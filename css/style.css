@@ -1,0 +1,206 @@
+/* Universal Box Sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    background-color: #6fb00d;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #094c75;
+}
+
+header a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+/* Header Banner Layout */
+header {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1.4fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.header-center img {
+    width: 220px;
+    height: 220px;
+}
+
+/* Photo Collages */
+.collage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 2px;
+    height: 420px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+header .collage img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    border-radius: 0;
+    object-fit: cover;
+    display: block;
+    min-height: 0;
+}
+
+/* Fountain spans both rows on the right collage */
+.collage-right .tall {
+    grid-row: 1 / span 2;
+}
+
+/* Main Content Styles */
+main {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Schedule Heading Styles */
+table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+/* Schedule Table Styles */
+
+/* Table Header Styles */
+thead {
+    background-color: #0066cc;
+    color: #ffffff;
+}
+
+th {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #0000ccaf;
+}
+
+/* Table Body Styles */
+tbody tr:nth-child(even) {
+    background-color: #15c7d3;
+}
+
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #0000ccaf;
+}
+
+/* Course Cell Styles */
+/* CIT-313 Web Programming II */
+.course-cit313 {
+    background-color: #044512bf;
+    color: #ffffff;
+}
+
+/* CS-210 Data Structures and Algorithms */
+.course-cs210 {
+    background-color: #044512bf;
+    color: #ffffff;
+}
+
+/* CIT-365 Database Management */
+.course-cit365 {
+    background-color: #044512bf;
+    color: #ffffff;
+}
+
+/* CIT-352 Network Protocols and Admin */
+.course-cit352 {
+    background-color: #044512bf;
+    color: #ffffff;
+}
+
+/* PEL-115 Body Condition W/Weights */
+.course-pel115 {
+    background-color: #044512bf;
+    color: #ffffff;
+}
+
+/* MUS-142 Music in Society */
+.course-mus142 {
+    background-color: #094c75bf;
+    color: #ffffff;
+}
+
+/* Responsive Design Styles */
+.table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+    th,
+    tbody td {
+        padding: 6px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        grid-template-columns: 1fr;
+    }
+
+    .collage {
+        height: 220px;
+    }
+
+    .header-center img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* Tutoring Schedule Styles */
+
